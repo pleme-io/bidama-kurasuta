@@ -759,6 +759,22 @@
         "type": "github"
       }
     },
+    "engenho_2": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1794217287,
+        "narHash": "sha256-pBR5YeQSRdaoL/qggyKa+KqirQlOC5BOht5d5Zam/PA=",
+        "owner": "pleme-io",
+        "repo": "engenho",
+        "rev": "2eae4b564e6297d5de21c40b072d9712ae610043",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pleme-io",
+        "repo": "engenho",
+        "type": "github"
+      }
+    },
     "fenix": {
       "inputs": {
         "nixpkgs": [
@@ -2761,7 +2777,8 @@
     },
     "root": {
       "inputs": {
-        "blue": "blue"
+        "blue": "blue",
+        "engenho": "engenho_2"
       }
     },
     "rust-analyzer-src": {
